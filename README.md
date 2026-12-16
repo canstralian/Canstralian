@@ -180,6 +180,8 @@ It's:
 
 ## Connect
 
+**Professional portfolio:** [ChatGPT Sites](https://stephen-de-jager.canstralian.chatgpt.site) · [GitHub Pages — planned, not yet deployed](https://canstralian.github.io/)
+
 [GitHub](https://github.com/canstralian) · 📧 rbf.311@gmail.com
 
 ---
